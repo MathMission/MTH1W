@@ -1,0 +1,42 @@
+\documentclass{mmebernatchez}
+\lecon{3.2}\titrelecon{Réduire les termes semblables}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Les tuiles algébriques}
+\begin{aretenir}
+Les tuiles algébriques représentent les termes d'un polynôme. Les tuiles foncées (ici vertes) sont positives ; les tuiles rouges sont négatives. Une tuile positive et une tuile négative de même forme forment une \textbf{paire nulle}.
+\begin{center}\begin{tikzpicture}[scale=0.5]
+\draw[fill=green!40] (0,0) rectangle (2,2);\node[below] at (1,0){$x^2$};
+\draw[fill=green!40] (3,0) rectangle (3.6,2);\node[below] at (3.3,0){$x$};
+\draw[fill=green!40] (4.6,0) rectangle (5.2,0.6);\node[below] at (4.9,0){$1$};
+\draw[fill=red!35] (6.6,0) rectangle (8.6,2);\node[below] at (7.6,0){$-x^2$};
+\draw[fill=red!35] (9.6,0) rectangle (10.2,2);\node[below] at (9.9,0){$-x$};
+\draw[fill=red!35] (11.2,0) rectangle (11.8,0.6);\node[below] at (11.5,0){$-1$};
+\end{tikzpicture}\end{center}
+\end{aretenir}
+\begin{exemple}[Représenter avec des tuiles]
+Quel polynôme est représenté ? \par\smallskip
+\begin{center}\begin{tikzpicture}[scale=0.45]\draw[fill=green!40] (0,0) rectangle (2,2);\draw[fill=green!40] (2.4,0) rectangle (4.4,2);
+\foreach \i in {0,1,2}{\draw[fill=red!35] (5+\i*0.9,0) rectangle (5.6+\i*0.9,2);}\foreach \i in {0,1,2,3}{\draw[fill=green!40] (8+\i*0.9,0) rectangle (8.6+\i*0.9,0.6);}\end{tikzpicture}\end{center}
+\rep{15pt}{$2x^2-3x+4$}
+\end{exemple}
+
+\partie{B}{Les termes semblables}
+\begin{aretenir}
+Des \textbf{termes semblables} ont exactement les \textbf{mêmes variables} avec les \textbf{mêmes exposants} : $3x^2$ et $-5x^2$ sont semblables ; $3x^2$ et $3x$ ne le sont pas.\par
+Pour \textbf{réduire} une expression, on additionne les coefficients des termes semblables ; les variables et les exposants ne changent pas.
+\end{aretenir}
+\begin{exemple}[Termes semblables]
+Encercle les termes semblables à $4ab^2$ : \ $-ab^2$, \ $4a^2b$, \ $7b^2a$, \ $4ab$, \ $\frac12ab^2$
+\rep{15pt}{$-ab^2$, \ $7b^2a$ et $\frac12ab^2$}
+\end{exemple}
+\begin{exemple}[Réduire]
+a) $3x+5x$ \quad b) $7y-2-4y+9$ \quad c) $2x^2-5x+x^2+3x-1$ \quad d) $4ab-3a+2ab+a-5b$
+\rep{35pt}{a) $8x$ \quad b) $3y+7$ \quad c) $3x^2-2x-1$ \quad d) $6ab-2a-5b$}
+\end{exemple}
+\begin{exemple}[Le périmètre]
+Écris une expression simplifiée pour le périmètre d'un triangle dont les côtés mesurent $2x+3$, $x-1$ et $4x+5$.
+\rep{20pt}{$P=2x+3+x-1+4x+5=7x+7$}
+\end{exemple}
+\end{document}
