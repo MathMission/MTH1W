@@ -1,0 +1,46 @@
+\documentclass{mmebernatchez}
+\lecon{2.1}\titrelecon{Les puissances et la notation scientifique}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Les puissances}
+\begin{aretenir}
+Une \textbf{puissance} représente une multiplication répétée : dans $a^n$, $a$ est la \textbf{base} et $n$ est l'\textbf{exposant}.\par
+\centerline{$2^4=2\times2\times2\times2=16$}
+\textbf{Attention :} $(-3)^2=(-3)(-3)=9$, mais $-3^2=-(3\times3)=-9$.
+\end{aretenir}
+\begin{exemple}[Découvrir une régularité]
+Complète le tableau, puis trouve une règle pour $a^0$ et $a^{-n}$.\par\medskip
+\begin{center}\renewcommand{\arraystretch}{1.4}\begin{tabular}{|c|c|c|c|c|c|c|c|}\hline\rowcolor{papier}Puissance & $2^3$ & $2^2$ & $2^1$ & $2^0$ & $2^{-1}$ & $2^{-2}$ & $2^{-3}$\\\hline
+Valeur & 8 & 4 & 2 & \rouge{1} & \rouge{$\frac12$} & \rouge{$\frac14$} & \rouge{$\frac18$}\\\hline\end{tabular}\end{center}
+\rep{25pt}{Chaque fois que l'exposant diminue de 1, on divise par 2. Donc $a^0=1$ et $a^{-n}=\dfrac1{a^n}$.}
+\end{exemple}
+\begin{aretenir}
+\textbf{Exposant zéro :} $a^0=1$, \ $a\ne0$ \qquad \textbf{Exposant négatif :} $a^{-n}=\dfrac1{a^n}$, \ $a\ne0$
+\end{aretenir}
+\begin{exemple}[Forme exponentielle et forme développée]
+a) Écris sous forme exponentielle : $5\times5\times5\times5$ ; \ $(-2)(-2)(-2)$ ; \ $\frac23\times\frac23$.\par
+b) Écris sous forme développée, puis évalue : $3^4$ ; \ $(-4)^3$ ; \ $-4^2$ ; \ $\left(\frac12\right)^5$.
+\rep{40pt}{a) $5^4$ ; \ $(-2)^3$ ; \ $\left(\frac23\right)^2$\par b) $3\cdot3\cdot3\cdot3=81$ ; \ $(-4)(-4)(-4)=-64$ ; \ $-(4\cdot4)=-16$ ; \ $\frac1{32}$}
+\end{exemple}
+\begin{exemple}[Remplacer une variable]
+Évalue pour $x=-2$. \quad a) $x^4$ \quad b) $3x^3$ \quad c) $-x^2+5$
+\rep{25pt}{a) $(-2)^4=16$ \quad b) $3(-8)=-24$ \quad c) $-4+5=1$}
+\end{exemple}
+
+\partie{B}{La notation scientifique}
+\begin{aretenir}
+Un nombre en \textbf{notation scientifique} s'écrit $a\times10^n$, où $1\le|a|<10$ et $n$ est un entier.\par
+Le diamètre de la Voie lactée mesure environ $1\times10^{18}$~km ; un globule rouge mesure environ $7\times10^{-6}$~m.\par\smallskip
+\textbf{Notation scientifique $\rightarrow$ forme usuelle :} si $n>0$, on déplace la virgule de $n$ rangs vers la droite ; si $n<0$, de $|n|$ rangs vers la gauche.\par
+\textbf{Forme usuelle $\rightarrow$ notation scientifique :} on place la virgule après le premier chiffre non nul et on compte le nombre de rangs du déplacement. Un grand nombre a un exposant positif ; un nombre entre 0 et 1 a un exposant négatif.
+\end{aretenir}
+\begin{exemple}[Vers la forme usuelle]
+a) $3{,}2\times10^5$ \quad b) $7{,}05\times10^{-3}$ \quad c) $-1{,}8\times10^7$ \quad d) $9\times10^{-6}$
+\rep{25pt}{a) $320\,000$ \quad b) $0{,}007\,05$ \quad c) $-18\,000\,000$ \quad d) $0{,}000\,009$}
+\end{exemple}
+\begin{exemple}[Vers la notation scientifique]
+a) $45\,600\,000$ \quad b) $0{,}000\,38$ \quad c) $602\,000\,000\,000\,000\,000\,000\,000$ \quad d) $0{,}5$
+\rep{25pt}{a) $4{,}56\times10^7$ \quad b) $3{,}8\times10^{-4}$ \quad c) $6{,}02\times10^{23}$ \quad d) $5\times10^{-1}$}
+\end{exemple}
+\end{document}
