@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{6.3}\titrelecon{Représenter graphiquement des inéquations}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Pour représenter une inéquation du premier degré à deux variables :
+\begin{enumerate}[itemsep=0pt]
+\item Tracer la droite frontière (remplacer le symbole par $=$). On la trace en \textbf{pointillé} pour $<$ ou $>$ (les points de la droite ne sont pas des solutions) et en \textbf{trait plein} pour $\le$ ou $\ge$.
+\item Ombrer la région des solutions : si $y$ est isolé, on ombre \textbf{au-dessus} pour $y>$ ou $y\ge$ et \textbf{au-dessous} pour $y<$ ou $y\le$.
+\item Vérifier avec un point test (souvent $(0,0)$).
+\end{enumerate}
+\end{aretenir}
+\begin{exemple}[Représenter]
+a) $y\le-\frac12x+2$ \qquad b) $y>3x-1$
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\addplot[fill=reponse!30,fill opacity=0.55,draw=none] coordinates {(-10.000,-10.000) (10.000,-10.000) (10.000,-3.000) (-10.000,7.000)} -- cycle;\addplot[reponse,line width=1.2pt,solid,domain=-10:10,samples=2]{-0.5*x+2};}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\grilledix[]{\addplot[fill=reponse!30,fill opacity=0.55,draw=none] coordinates {(-10.000,-10.000) (-3.000,-10.000) (3.667,10.000) (-10.000,10.000)} -- cycle;\addplot[reponse,line width=1.2pt,dashed,domain=-10:10,samples=2]{3*x+-1};}\end{minipage}\par\medskip
+\rep{25pt}{a) trait plein, on ombre au-dessous \quad b) pointillé, on ombre au-dessus ; test $(0,0)$ : $0>-1$ \checkmark}
+\end{exemple}
+\begin{exemple}[Isoler $y$ d'abord]
+Représente $2x+3y<6$.
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\addplot[fill=reponse!30,fill opacity=0.55,draw=none] coordinates {(-10.000,-10.000) (10.000,-10.000) (10.000,-4.667) (-10.000,8.667)} -- cycle;\addplot[reponse,line width=1.2pt,dashed,domain=-10:10,samples=2]{-0.6666666666666666*x+2};}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\rep{60pt}{$3y<-2x+6$ ; $y<-\frac23x+2$\par Droite en pointillé, on ombre au-dessous. Test $(0,0)$ : $0<6$ \checkmark}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Une situation]
+Leila travaille comme gardienne (12~\$/h) et comme tutrice (20~\$/h). Elle veut gagner au moins 240~\$ cette semaine. Écris une inéquation et nomme deux combinaisons possibles.
+\rep{30pt}{$12g+20t\ge240$. Exemples : 20 h de garde ; 10 h de garde et 6 h de tutorat ($120+120=240$).}
+\end{exemple}
+\end{document}

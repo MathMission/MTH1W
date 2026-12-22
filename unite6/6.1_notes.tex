@@ -1,0 +1,21 @@
+\documentclass{mmebernatchez}
+\lecon{6.1}\titrelecon{Les systèmes d'équations linéaires}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Un \textbf{système d'équations linéaires} est un ensemble de deux équations linéaires ou plus. La \textbf{solution} du système est le \textbf{point d'intersection} des droites : c'est le point dont les coordonnées vérifient toutes les équations.\par
+On trace les deux droites sur le même plan, puis on lit le point d'intersection. On vérifie en remplaçant ses coordonnées dans chaque équation.\par
+Deux droites parallèles distinctes n'ont \textbf{aucun} point d'intersection ; deux droites confondues en ont une \textbf{infinité}.
+\end{aretenir}
+\begin{exemple}[Résoudre graphiquement]
+a) $y=2x-3$ et $y=-x+3$ \qquad b) $y=\frac12x+1$ et $x+y=-5$
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\droite{2*x-3}\droite[reponse!60!black]{-x+3}\pt{2,1}}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\grilledix[]{\droite{0.5*x+1}\droite[reponse!60!black]{-x-5}\pt{-4,-1}}\end{minipage}\par\medskip
+\rep{25pt}{a) $(2,1)$ ; vérification : $1=2(2)-3$ \checkmark \ et $1=-2+3$ \checkmark \quad b) $y=-x-5$ ; intersection $(-4,-1)$}
+\end{exemple}
+\begin{exemple}[Un club de ski]
+Mike hésite entre deux options. Option A : 60~\$ d'abonnement plus 15~\$ par journée de ski. Option B : 30~\$ par journée, sans abonnement.\par a) Écris une équation pour chaque option. b) Trace les deux droites. c) Pour combien de journées les options coûtent-elles le même prix ? d) Quelle option choisir pour 6 journées ?
+\par\medskip\noindent\begin{minipage}[t]{0.50\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=5cm,height=4.5cm,xmin=0,xmax=8,ymin=0,ymax=240,xtick distance=1,ytick distance=40,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=0:8]{60+15*x};\addplot[reponse!60!black,line width=1.2pt,domain=0:8]{30*x};\pt{4,120}}\end{minipage}\hfill\begin{minipage}[t]{0.47\linewidth}\vspace{0pt}\rep{70pt}{a) A : $C=15j+60$ ; \ B : $C=30j$\par c) Intersection $(4,120)$ : pour 4 journées, les deux coûtent 120~\$.\par d) Pour 6 journées : A coûte 150~\$ et B coûte 180~\$ ; l'option A est meilleure.}\end{minipage}\par\medskip
+
+\end{exemple}
+\end{document}

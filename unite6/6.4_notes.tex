@@ -1,0 +1,33 @@
+\documentclass{mmebernatchez}
+\lecon{6.4}\titrelecon{Les relations inverses}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Exploration}
+\begin{exemple}[Des rectangles d'aire 12]
+Trouve toutes les dimensions entières possibles d'un rectangle d'aire 12~cm$^2$, puis place les points (longueur, largeur).
+\par\medskip\noindent\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$x$ & $y$\\\hline 1&\rouge{12}\\\hline2&\rouge{6}\\\hline3&\rouge{4}\\\hline4&\rouge{3}\\\hline6&\rouge{2}\\\hline12&\rouge{1}\\\hline\end{tabular}\end{minipage}\hfill\begin{minipage}[t]{0.67\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=4.5cm,height=4.5cm,xmin=0,xmax=13,ymin=0,ymax=13,xtick distance=2,ytick distance=2,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,domain=0.95:13,samples=80]{12/x};\pt{1,12}\pt{2,6}\pt{3,4}\pt{4,3}\pt{6,2}\pt{12,1}}\end{minipage}\par\medskip
+
+\rep{20pt}{Quand $x$ double, $y$ est divisé par 2. Le produit $xy$ reste toujours égal à 12.}
+\end{exemple}
+\begin{aretenir}
+Une \textbf{relation inverse} s'écrit $xy=k$ (ou $y=\frac kx$), où $k$ est une constante. Quand une variable augmente, l'autre diminue de façon que leur produit reste constant.\par
+Le graphique a \textbf{deux branches}. Il ne touche jamais les axes : $x\ne0$ et $y\ne0$ (les axes sont des \textbf{asymptotes}). Si $k>0$, les branches sont dans les quadrants I et III ; si $k<0$, dans les quadrants II et IV.
+\end{aretenir}
+
+\partie{B}{Représenter $xy=k$}
+\begin{exemple}[Tracer]
+Trace en trouvant des points clés sur chaque branche. \quad a) $xy=8$ \qquad b) $y=-\frac6x$
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\addplot[reponse,line width=1.2pt,solid,domain=0.3:10,samples=80]{8/x};\addplot[reponse,line width=1.2pt,solid,domain=-10:-0.3,samples=80]{8/x};\pt{1,8}\pt{2,4}\pt{4,2}\pt{8,1}\pt{-1,-8}\pt{-2,-4}\pt{-4,-2}\pt{-8,-1}}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\grilledix[]{\addplot[reponse,line width=1.2pt,solid,domain=0.3:10,samples=80]{-6/x};\addplot[reponse,line width=1.2pt,solid,domain=-10:-0.3,samples=80]{-6/x};\pt{1,-6}\pt{2,-3}\pt{3,-2}\pt{6,-1}\pt{-1,6}\pt{-2,3}\pt{-3,2}\pt{-6,1}}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Trouver l'équation]
+Le graphique d'une relation inverse passe par $(-3,5)$. Écris son équation.\rep{15pt}{$k=(-3)(5)=-15$ : \ $xy=-15$}
+\end{exemple}
+
+\partie{C}{Les inéquations}
+\begin{exemple}[Représenter $xy>5$]
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\addplot[fill=reponse!30,fill opacity=0.55,draw=none] coordinates {(0.500,10.000) (0.738,6.780) (0.975,5.128) (1.212,4.124) (1.450,3.448) (1.688,2.963) (1.925,2.597) (2.163,2.312) (2.400,2.083) (2.638,1.896) (2.875,1.739) (3.112,1.606) (3.350,1.493) (3.587,1.394) (3.825,1.307) (4.062,1.231) (4.300,1.163) (4.537,1.102) (4.775,1.047) (5.013,0.998) (5.250,0.952) (5.487,0.911) (5.725,0.873) (5.963,0.839) (6.200,0.806) (6.438,0.777) (6.675,0.749) (6.912,0.723) (7.150,0.699) (7.388,0.677) (7.625,0.656) (7.862,0.636) (8.100,0.617) (8.338,0.600) (8.575,0.583) (8.812,0.567) (9.050,0.552) (9.287,0.538) (9.525,0.525) (9.762,0.512) (10.000,0.500) (10.000,10.000) (0.500,10.000)} -- cycle;\addplot[fill=reponse!30,fill opacity=0.55,draw=none] coordinates {(-10.000,-0.500) (-9.762,-0.512) (-9.525,-0.525) (-9.287,-0.538) (-9.050,-0.552) (-8.812,-0.567) (-8.575,-0.583) (-8.338,-0.600) (-8.100,-0.617) (-7.862,-0.636) (-7.625,-0.656) (-7.388,-0.677) (-7.150,-0.699) (-6.912,-0.723) (-6.675,-0.749) (-6.438,-0.777) (-6.200,-0.806) (-5.963,-0.839) (-5.725,-0.873) (-5.487,-0.911) (-5.250,-0.952) (-5.013,-0.998) (-4.775,-1.047) (-4.537,-1.102) (-4.300,-1.163) (-4.062,-1.231) (-3.825,-1.307) (-3.588,-1.394) (-3.350,-1.493) (-3.112,-1.606) (-2.875,-1.739) (-2.638,-1.896) (-2.400,-2.083) (-2.162,-2.312) (-1.925,-2.597) (-1.688,-2.963) (-1.450,-3.448) (-1.213,-4.124) (-0.975,-5.128) (-0.738,-6.780) (-0.500,-10.000) (-0.500,-10.000) (-10.000,-10.000)} -- cycle;\addplot[reponse,line width=1.2pt,dashed,domain=0.3:10,samples=80]{5/x};\addplot[reponse,line width=1.2pt,dashed,domain=-10:-0.3,samples=80]{5/x};}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\rep{60pt}{Courbe $xy=5$ en pointillé. Test : $(1,1)$ donne $1>5$, faux ; $(5,5)$ donne $25>5$, vrai. On ombre la région « à l'extérieur » de chaque branche.}\end{minipage}\par\medskip
+
+\end{exemple}
+\end{document}

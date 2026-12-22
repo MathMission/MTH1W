@@ -1,0 +1,24 @@
+\documentclass{mmebernatchez}
+\lecon{6.2}\titrelecon{Les transformations de fonctions linéaires}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Une \textbf{transformation} change la position ou l'orientation d'un graphique. À partir de $y=mx$ :
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Translation verticale} de $k$ unités : $y=mx+k$ (vers le haut si $k>0$, vers le bas si $k<0$).
+\item \textbf{Translation horizontale} de $h$ unités : $y=m(x-h)$ (vers la droite si $h>0$, vers la gauche si $h<0$).
+\item \textbf{Réflexion} par rapport à l'axe des $x$ ou des $y$ : la pente change de signe : $y=-mx$.
+\item \textbf{Rotation de $90^\circ$} autour de l'origine : la pente devient l'inverse opposé : $y=-\frac1mx$.
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Appliquer une transformation à $y=-\frac12x$]
+Écris l'équation de l'image et trace-la. \par a) translation de 3 unités vers le bas \quad b) translation de 2 unités vers la gauche \quad c) réflexion par rapport à l'axe des $x$ \quad d) rotation de $90^\circ$ dans le sens horaire autour de l'origine
+\par\medskip\noindent\begin{minipage}[t]{0.48\linewidth}\vspace{0pt}\grilledix[]{\addplot[black,dashed,thick,domain=-10:10]{-x/2};\droite{-x/2-3}\droite[reponse!60!black]{-(x+2)/2}}\end{minipage}\hfill\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}\grilledix[]{\addplot[black,dashed,thick,domain=-10:10]{-x/2};\droite{x/2}\droite[reponse!60!black]{2*x}}\end{minipage}\par\medskip
+\rep{35pt}{a) $y=-\frac12x-3$ \quad b) $y=-\frac12(x+2)=-\frac12x-1$ \quad c) $y=\frac12x$ \quad d) $y=2x$}
+\end{exemple}
+\begin{exemple}[Combiner des transformations]
+a) La droite $y=8x$ subit une translation de 2 unités vers le bas et de 4 unités vers la droite. Écris l'équation de l'image.\par b) La droite $y=-3x$ subit une translation de 1 unité vers le haut, de 2 unités vers la gauche, puis une réflexion par rapport à l'axe des $y$. Écris l'équation de l'image.
+\rep{45pt}{a) $y=8(x-4)-2=8x-34$\par b) Translations : $y=-3(x+2)+1=-3x-5$ ; réflexion par rapport à l'axe des $y$ ($x\to-x$) : $y=3x-5$}
+\end{exemple}
+\end{document}
