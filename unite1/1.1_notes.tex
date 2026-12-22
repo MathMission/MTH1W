@@ -1,0 +1,58 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{Les nombres entiers}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Qu'est-ce qu'un nombre entier ?}
+\begin{aretenir}
+Les \textbf{nombres entiers} sont les nombres naturels (1, 2, 3, …), leurs opposés et zéro. Ils ne comprennent ni fractions ni nombres décimaux.\par
+\centerline{Entiers ($\mathbb Z$) : $\{\dots,-3,-2,-1,0,1,2,3,\dots\}$}
+On les représente sur une droite numérique, qui se prolonge à l'infini dans les deux sens.
+\begin{center}\begin{tikzpicture}[scale=0.7]\draw[<->,thick] (-6.5,0)--(6.5,0);\foreach \x in {-6,...,6}{\draw (\x,0.12)--(\x,-0.12) node[below,font=\small]{$\x$};}\end{tikzpicture}\end{center}
+\end{aretenir}
+\begin{exemple}[Les entiers dans la vie courante]
+Nomme des situations de la vie courante où l'on utilise des nombres entiers.
+\rep{30pt}{Température ($-12\,^\circ$C), solde d'un compte bancaire, altitude (au-dessus ou au-dessous du niveau de la mer), étages d'un stationnement souterrain, pointage au golf, gains et pertes…}
+\end{exemple}
+
+\partie{B}{Additionner et soustraire des entiers}
+\begin{aretenir}
+\begin{itemize}[itemsep=1pt]
+\item Additionner un entier \textbf{positif} : on se déplace vers la \textbf{droite} sur la droite numérique. \quad $3+4=7$
+\item Additionner un entier \textbf{négatif} : on se déplace vers la \textbf{gauche}. \quad $1+(-3)=-2$
+\item Soustraire un entier, c'est \textbf{additionner son opposé}. \quad $-3-(-5)=-3+5=2$ \quad $10-4=10+(-4)=6$
+\end{itemize}
+\textbf{Autre méthode :} on combine deux signes voisins en un seul : deux signes identiques donnent $+$ ; deux signes contraires donnent $-$. Ensuite, on vérifie sur la droite numérique.
+\end{aretenir}
+\begin{exemple}[Additionner et soustraire]
+\makebox[0.250\linewidth][l]{a) $-5+2$}\makebox[0.250\linewidth][l]{b) $3+(-7)$}\makebox[0.250\linewidth][l]{c) $10-12$}\makebox[0.250\linewidth][l]{d) $15-(-6)$}\par
+\rep{20pt}{a) $-3$ \quad b) $-4$ \quad c) $-2$ \quad d) $21$}
+\makebox[0.250\linewidth][l]{a) $5+(-7)$}\makebox[0.250\linewidth][l]{b) $-3-(-7)$}\makebox[0.250\linewidth][l]{c) $10+(-3)$}\makebox[0.250\linewidth][l]{d) $-4-(-6)$}\par
+\rep{20pt}{a) $5-7=-2$ \quad b) $-3+7=4$ \quad c) $10-3=7$ \quad d) $-4+6=2$}
+\end{exemple}
+
+\partie{C}{Multiplier et diviser des entiers}
+\begin{aretenir}
+\begin{itemize}[itemsep=1pt]
+\item Deux entiers de \textbf{même signe} : le produit ou le quotient est \textbf{positif}. \quad $(-7)(-8)=56$
+\item Deux entiers de \textbf{signes contraires} : le produit ou le quotient est \textbf{négatif}. \quad $63\div(-9)=-7$
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Multiplier et diviser]
+\makebox[0.250\linewidth][l]{a) $-5\times2$}\makebox[0.250\linewidth][l]{b) $(-3)(-7)$}\makebox[0.250\linewidth][l]{c) $\dfrac{-35}{7}$}\makebox[0.250\linewidth][l]{d) $-52\div(-13)$}\par
+\rep{20pt}{a) $-10$ \quad b) $21$ \quad c) $-5$ \quad d) $4$}
+\end{exemple}
+
+\partie{D}{La priorité des opérations}
+\begin{aretenir}
+On effectue les opérations dans cet ordre (\textbf{PEDMAS}) : \textbf{P}arenthèses, \textbf{E}xposants, \textbf{D}ivisions et \textbf{M}ultiplications de gauche à droite, \textbf{A}dditions et \textbf{S}oustractions de gauche à droite.
+\end{aretenir}
+\begin{exemple}[La priorité des opérations]
+\makebox[0.333\linewidth][l]{a) $-3+4\times(-2)$}\makebox[0.333\linewidth][l]{b) $(-6+2)^2\div(-8)$}\makebox[0.333\linewidth][l]{c) $-2^2+(-2)^2$}\par
+\rep{40pt}{a) $-3+(-8)=-11$ \quad b) $(-4)^2\div(-8)=16\div(-8)=-2$ \quad c) $-4+4=0$ \ (attention : $-2^2=-(2^2)=-4$)}
+\end{exemple}
+\begin{exemple}[La température]
+À 6 h, la température était de $-14\,^\circ$C. À midi, elle était de $3\,^\circ$C. De combien de degrés la température a-t-elle augmenté ?
+\rep{25pt}{$3-(-14)=3+14=17$ : elle a augmenté de $17\,^\circ$C.}
+\end{exemple}
+\end{document}

@@ -1,0 +1,68 @@
+\documentclass{mmebernatchez}
+\lecon{1.2}\titrelecon{Les fractions}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Les types de fractions}
+\begin{aretenir}
+\begin{center}\renewcommand{\arraystretch}{1.6}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier}Fraction propre & Fraction impropre & Nombre fractionnaire\\\hline
+$\frac25$ & $\frac72$ & $2\frac45$\\ numérateur $<$ dénominateur & numérateur $>$ dénominateur & nombre entier $+$ fraction\\\hline\end{tabular}\end{center}
+\textbf{Nombre fractionnaire $\rightarrow$ fraction impropre :} on multiplie le nombre entier par le dénominateur, on ajoute le numérateur et on garde le même dénominateur.\par
+\textbf{Fraction impropre $\rightarrow$ nombre fractionnaire :} on divise le numérateur par le dénominateur ; le quotient est le nombre entier et le reste devient le numérateur.
+\end{aretenir}
+\begin{exemple}[Convertir]
+a) Écris $3\frac25$ sous la forme d'une fraction impropre. \qquad b) Écris $\frac{11}3$ sous la forme d'un nombre fractionnaire.
+\rep{25pt}{a) $\frac{3(5)+2}5=\frac{17}5$ \qquad b) $11\div3=3$ reste 2 : $3\frac23$}
+\end{exemple}
+
+\partie{B}{Les fractions unitaires}
+\begin{aretenir}
+Une \textbf{fraction unitaire} a un numérateur égal à 1. Les fractions unitaires servent à construire toutes les autres fractions :
+\[\frac54=\frac14+\frac14+\frac14+\frac14+\frac14=5\left(\frac14\right)=1\tfrac14=1{,}25\]
+\end{aretenir}
+\begin{exemple}[Les fractions unitaires]
+a) Écris $\frac1{10}+\frac1{10}+\frac1{10}$ sous la forme d'une seule fraction. \qquad b) Écris $\frac4{11}$ comme une somme de fractions unitaires.
+\rep{25pt}{a) $3\left(\frac1{10}\right)=\frac3{10}$ \qquad b) $\frac1{11}+\frac1{11}+\frac1{11}+\frac1{11}$}
+\end{exemple}
+\begin{exemple}[La règle en pouces]
+Sur une règle impériale, chaque pouce est divisé en seizièmes. Place les mesures suivantes sur la règle : $\frac38$~po, $\frac5{16}$~po, $2\frac18$~po, $1\frac34$~po.
+\begin{center}\begin{tikzpicture}[x=4.2cm]\draw[thick] (0,0)--(3,0);\foreach \i in {0,...,48}{\pgfmathsetmacro{\h}{mod(\i,16)==0?0.5:(mod(\i,8)==0?0.38:(mod(\i,4)==0?0.28:(mod(\i,2)==0?0.2:0.12)))}\draw (\i/16,0)--(\i/16,\h);}
+\foreach \x in {0,1,2,3}{\node[below] at (\x,0){\x};}
+\ifenseignant\foreach \v/\t/\y in {0.375/$\frac38$/0.6,0.3125/$\frac5{16}$/1.15,2.125/$2\frac18$/0.6,1.75/$1\frac34$/0.6}{\draw[reponse] (\v,0.5)--(\v,\y);\fill[reponse] (\v,0.5) circle (1.5pt);\node[reponse,above,font=\scriptsize] at (\v,\y){\t};}\fi\end{tikzpicture}\end{center}
+\end{exemple}
+
+\partie{C}{Simplifier des fractions}
+\begin{aretenir}
+On simplifie une fraction en divisant le numérateur et le dénominateur par leur \textbf{plus grand facteur commun} (PGFC). \quad $\frac{12}{18}=\frac{12\div6}{18\div6}=\frac23$
+\end{aretenir}
+\begin{exemple}[Simplifier]
+\makebox[0.333\linewidth][l]{a) $\frac{15}{20}$}\makebox[0.333\linewidth][l]{b) $\frac{50}{100}$}\makebox[0.333\linewidth][l]{c) $\frac{27}{45}$}\par
+\rep{20pt}{a) $\frac34$ \quad b) $\frac12$ \quad c) $\frac35$}
+\end{exemple}
+
+\partie{D}{Multiplier et diviser des fractions}
+\begin{aretenir}
+\textbf{Multiplier :} on multiplie les numérateurs entre eux et les dénominateurs entre eux, puis on simplifie (on peut aussi simplifier en croix avant de multiplier).\par
+\textbf{Diviser :} on garde la première fraction, on change la division en multiplication et on prend l'\textbf{inverse} de la deuxième fraction.
+\end{aretenir}
+\begin{exemple}[Multiplier et diviser]
+\makebox[0.250\linewidth][l]{a) $\frac23\times\frac57$}\makebox[0.250\linewidth][l]{b) $\frac45\times\frac92$}\makebox[0.250\linewidth][l]{c) $\frac23\div\frac45$}\makebox[0.250\linewidth][l]{d) $\frac56\div\frac43$}\par
+\rep{40pt}{a) $\frac{10}{21}$ \quad b) $\frac{36}{10}=\frac{18}5$ \quad c) $\frac23\times\frac54=\frac{10}{12}=\frac56$ \quad d) $\frac56\times\frac34=\frac{15}{24}=\frac58$}
+\end{exemple}
+
+\partie{E}{Additionner et soustraire des fractions}
+\begin{aretenir}
+On trouve un \textbf{dénominateur commun}, on additionne ou soustrait les numérateurs, on garde le dénominateur, puis on simplifie.\par
+Avec des nombres fractionnaires, on les transforme d'abord en fractions impropres.
+\end{aretenir}
+\begin{exemple}[Additionner et soustraire]
+\makebox[0.250\linewidth][l]{a) $\frac25+\frac3{10}$}\makebox[0.250\linewidth][l]{b) $\frac7{12}+\frac58$}\makebox[0.250\linewidth][l]{c) $\frac9{10}-\frac3{20}$}\makebox[0.250\linewidth][l]{d) $\frac7{15}-\frac49$}\par
+\rep{40pt}{a) $\frac4{10}+\frac3{10}=\frac7{10}$ \quad b) $\frac{14}{24}+\frac{15}{24}=\frac{29}{24}$ \quad c) $\frac{18}{20}-\frac3{20}=\frac{15}{20}=\frac34$ \quad d) $\frac{21}{45}-\frac{20}{45}=\frac1{45}$}
+\makebox[0.500\linewidth][l]{a) $2\frac13+1\frac34$}\makebox[0.500\linewidth][l]{b) $-1\frac12-\frac23$}\par
+\rep{35pt}{a) $\frac73+\frac74=\frac{28}{12}+\frac{21}{12}=\frac{49}{12}=4\frac1{12}$ \quad b) $-\frac32-\frac23=-\frac96-\frac46=-\frac{13}6=-2\frac16$}
+\end{exemple}
+\begin{exemple}[Une recette]
+Une recette demande $2\frac14$ tasses de farine. Combien de farine faut-il pour faire une recette et demie ?
+\rep{25pt}{$\frac94\times\frac32=\frac{27}8=3\frac38$ tasses}
+\end{exemple}
+\end{document}

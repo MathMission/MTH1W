@@ -1,0 +1,51 @@
+\documentclass{mmebernatchez}
+\lecon{1.4}\titrelecon{Les ensembles de nombres}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Introduction aux ensembles}
+\begin{aretenir}
+Un \textbf{ensemble} est une collection d'objets (par exemple des nombres) qui ont une propriété commune. L'ordre des éléments n'a pas d'importance. On écrit les éléments entre accolades.\par
+\{rouge, jaune, bleu\} est un ensemble \textbf{fini} ; $\{1,2,3,\dots\}$ est un ensemble \textbf{infini} (les points de suspension signifient « et ainsi de suite »).\par
+\textbf{Notation en compréhension :} $\{x\mid x>0\}$ se lit « l'ensemble des $x$ tels que $x$ est plus grand que 0 ».\par
+Un \textbf{sous-ensemble} $A$ d'un ensemble $B$ ne contient que des éléments de $B$. On écrit $A\subseteq B$. L'ensemble vide se note $\{\ \}$ ou $\varnothing$.
+\end{aretenir}
+\begin{exemple}[Les sous-ensembles]
+a) Nomme tous les sous-ensembles de $A=\{1,2\}$. \qquad b) Nomme tous les sous-ensembles de $B=\{1,2,3\}$.
+\rep{35pt}{a) $\{\ \}$, $\{1\}$, $\{2\}$, $\{1,2\}$ : 4 sous-ensembles\par b) $\{\ \}$, $\{1\}$, $\{2\}$, $\{3\}$, $\{1,2\}$, $\{1,3\}$, $\{2,3\}$, $\{1,2,3\}$ : 8 sous-ensembles}
+\end{exemple}
+\begin{aretenir}[Nombre de sous-ensembles]
+Un ensemble de $n$ éléments a $2^n$ sous-ensembles.
+\end{aretenir}
+
+\partie{B}{Les sous-ensembles des nombres réels}
+\begin{aretenir}
+Les \textbf{nombres réels} ($\mathbb R$) sont tous les nombres qu'on peut placer sur une droite numérique.
+\begin{itemize}[itemsep=0pt]
+\item Nombres \textbf{naturels} ($\mathbb N$) : $\{1,2,3,4,\dots\}$, les nombres pour compter.
+\item Nombres \textbf{entiers naturels} ($\mathbb W$) : $\{0,1,2,3,\dots\}$, les naturels et zéro.
+\item Nombres \textbf{entiers} ($\mathbb Z$) : $\{\dots,-2,-1,0,1,2,\dots\}$.
+\item Nombres \textbf{rationnels} ($\mathbb Q$) : les nombres qui s'écrivent sous la forme $\frac ab$, où $a$ et $b$ sont des entiers et $b\ne0$. Ex. : $4$, $\frac23$, $-\frac57$, $0{,}125$, $0{,}\overline6$.
+\item Nombres \textbf{irrationnels} ($\overline{\mathbb Q}$) : les nombres qui ne s'écrivent pas sous forme de fraction. Ex. : $\sqrt2$, $\pi$.
+\end{itemize}
+Un nombre décimal est rationnel s'il est \textbf{fini} ou \textbf{périodique} ; il est irrationnel s'il est infini et non périodique.
+\end{aretenir}
+\begin{center}\begin{tikzpicture}[scale=0.85,every node/.style={font=\small}]
+\draw[thick,rounded corners] (-5.2,-2.4) rectangle (5.2,2.6);\node[anchor=north west] at (-5.1,2.55){Réels $\mathbb R$};
+\draw[thick,rounded corners,fill=papier] (-4.9,-2.1) rectangle (1.6,2.1);\node[anchor=north west] at (-4.8,2.05){Rationnels $\mathbb Q$};
+\draw[thick,rounded corners] (1.9,-2.1) rectangle (4.9,2.1);\node[anchor=north west] at (2,2.05){Irrationnels $\overline{\mathbb Q}$};
+\draw[thick] (-1.5,-0.2) ellipse (2.6 and 1.55);\node at (-1.5,1.05){Entiers $\mathbb Z$};
+\draw[thick] (-1.1,-0.45) ellipse (1.75 and 1);\node at (-1.1,0.25){Entiers naturels $\mathbb W$};
+\draw[thick] (-1,-0.75) ellipse (1 and 0.5);\node at (-1,-0.75){Naturels $\mathbb N$};
+\node[gray] at (-4,-0.2){$\frac23$};\node[gray] at (-4,-1.2){$0{,}125$};\node[gray] at (0.9,1.6){$0{,}\overline6$};\node[gray] at (-3.5,0.4){$-5$};\node[gray] at (0.2,-0.2){$0$};
+\node[gray] at (3.4,0.9){$\sqrt2$};\node[gray] at (3.4,0){$\pi$};\node[gray] at (3.4,-0.9){$2{,}236\,06\dots$};
+\end{tikzpicture}\end{center}
+\begin{exemple}[Écrire des ensembles]
+a) Les entiers naturels plus petits que 4. \quad b) Les entiers multiples de 3. \quad c) Les nombres naturels impairs. \quad d) $\{x\mid x=2n,\ n\in\mathbb N\}$
+\rep{40pt}{a) $\{0,1,2,3\}$ \quad b) $\{\dots,-6,-3,0,3,6,\dots\}$ \quad c) $\{1,3,5,7,\dots\}$ \quad d) $\{2,4,6,8,\dots\}$}
+\end{exemple}
+\begin{exemple}[À quels ensembles appartient chaque nombre ?]
+a) $-3$ \qquad b) $0$ \qquad c) $\sqrt3$ \qquad d) $0{,}\overline{45}$ \qquad e) $\frac{12}4$
+\rep{30pt}{a) $\mathbb Z,\mathbb Q,\mathbb R$ \quad b) $\mathbb W,\mathbb Z,\mathbb Q,\mathbb R$ \quad c) $\overline{\mathbb Q},\mathbb R$ \quad d) $\mathbb Q,\mathbb R$ \quad e) $\frac{12}4=3$ : $\mathbb N,\mathbb W,\mathbb Z,\mathbb Q,\mathbb R$}
+\end{exemple}
+\end{document}
