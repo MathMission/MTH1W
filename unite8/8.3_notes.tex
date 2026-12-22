@@ -1,0 +1,26 @@
+\documentclass{mmebernatchez}
+\lecon{8.3}\titrelecon{Les diagrammes de dispersion}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Un \textbf{diagramme de dispersion} (nuage de points) montre la relation entre deux variables. La \textbf{corrélation} décrit cette relation :
+\begin{itemize}[itemsep=1pt]
+\item \textbf{positive} : quand $x$ augmente, $y$ a tendance à augmenter ;
+\item \textbf{négative} : quand $x$ augmente, $y$ a tendance à diminuer ;
+\item \textbf{nulle} : aucune tendance.
+\end{itemize}
+La corrélation est \textbf{forte} si les points sont près d'une droite et \textbf{faible} s'ils sont dispersés. Une corrélation n'indique pas nécessairement une relation de cause à effet.\par
+La \textbf{droite la mieux ajustée} passe le plus près possible de tous les points (environ autant de points au-dessus qu'au-dessous). On l'utilise pour faire des prédictions : \textbf{interpolation} (à l'intérieur des données) ou \textbf{extrapolation} (à l'extérieur, moins fiable).
+\end{aretenir}
+\begin{exemple}[Le temps d'étude et les résultats]
+\par\medskip\noindent\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\renewcommand{\arraystretch}{1.15}\begin{tabular}{|c|c|}\hline\rowcolor{papier}Heures d'étude & Résultat (\%)\\\hline 2&60\\\hline 3&65\\\hline 4&71\\\hline 5&74\\\hline 6&82\\\hline 7&85\\\hline 8&91\\\hline\end{tabular}\end{minipage}\hfill\begin{minipage}[t]{0.62\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=5.2cm,height=4.2cm,xmin=0,xmax=10,ymin=50,ymax=100,xtick distance=1,ytick distance=10,ticklabel style={font=\tiny}}{\addplot[only marks,mark=*,reponse] coordinates {(2,60) (3,65) (4,71) (5,74) (6,82) (7,85) (8,91)};\addplot[reponse,line width=1.1pt,domain=0:10]{5.143*x+49.714};}\end{minipage}\par\medskip
+
+a) Trace le diagramme de dispersion et décris la corrélation. \quad b) Trace la droite la mieux ajustée et trouve son équation. \quad c) Prédis le résultat d'un élève qui étudie 9 heures.
+\rep{45pt}{a) Corrélation positive forte. \quad b) Par exemple par $(2,60)$ et $(8,91)$ : $m\approx5{,}2$ ; $y\approx5{,}2x+50$ (une droite proche convient)\par c) $y\approx5{,}2(9)+50\approx97\,\%$ (extrapolation : prédiction moins fiable)}
+\end{exemple}
+\begin{exemple}[Quel type de corrélation ?]
+a) la taille et la pointure des chaussures \quad b) le prix d'une voiture usagée et son kilométrage \quad c) la date de naissance et la note en mathématiques
+\rep{25pt}{a) positive \quad b) négative \quad c) nulle}
+\end{exemple}
+\end{document}

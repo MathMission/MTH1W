@@ -1,0 +1,13 @@
+\documentclass{mmebernatchez}
+\lecon{8.2}\titrelecon{Les mesures de dispersion et les diagrammes à moustaches}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Trouve l'étendue, les quartiles et l'écart interquartile.\par a) 3, 5, 6, 9, 11, 12, 14 \quad b) 21, 25, 28, 30, 32, 35, 38, 41, 44, 50\rep{40pt}{a) étendue $11$ ; $Q_1=5$ ; $Q_2=9$ ; $Q_3=12$ ; EI $=7$\par b) étendue $29$ ; $Q_1=28$ ; $Q_2=33{,}5$ ; $Q_3=41$ ; EI $=13$}\end{question}
+
+\begin{question}Trace le diagramme à moustaches des données de la question 1 b).\par\smallskip\centerline{\begin{tikzpicture}[x=0.28125cm]\draw[->] (20,0)--(53.2,0);\foreach \t in {20,24,...,52}{\draw (\t,0.1)--(\t,-0.1) node[below,font=\tiny]{\t};}\ifenseignant \draw[reponse,thick] (21,0.7)--(28,0.7);\draw[reponse,thick] (41,0.7)--(50,0.7);\draw[reponse,thick] (28,0.35) rectangle (41,1.05);\draw[reponse,thick] (33.5,0.35)--(33.5,1.05);\draw[reponse,thick] (21,0.5)--(21,0.9);\draw[reponse,thick] (50,0.5)--(50,0.9);\fi\end{tikzpicture}}\end{question}
+
+\begin{question}Lis le diagramme à moustaches : donne le minimum, $Q_1$, la médiane, $Q_3$, le maximum, l'étendue et l'écart interquartile.\par\smallskip\centerline{\begin{tikzpicture}[x=0.642857cm]\draw[->] (12,0)--(26.6,0);\foreach \t in {12,14,...,26}{\draw (\t,0.1)--(\t,-0.1) node[below,font=\tiny]{\t};}\draw[black,thick] (14,0.7)--(16.5,0.7);\draw[black,thick] (22.5,0.7)--(25,0.7);\draw[black,thick] (16.5,0.35) rectangle (22.5,1.05);\draw[black,thick] (19,0.35)--(19,1.05);\draw[black,thick] (14,0.5)--(14,0.9);\draw[black,thick] (25,0.5)--(25,0.9);\end{tikzpicture}}\rep{25pt}{min 14 ; $Q_1=16{,}5$ ; médiane $19$ ; $Q_3=22{,}5$ ; max 25 ; étendue 11 ; EI $=6$}\end{question}
+
+\begin{question}Deux ensembles de données ont la même médiane, 50. Le premier a un EI de 6 et le second, un EI de 30. Décris la différence entre les deux ensembles.\rep{25pt}{Les données du premier sont regroupées près de 50 ; celles du second sont beaucoup plus étalées.}\end{question}
+
+\end{document}

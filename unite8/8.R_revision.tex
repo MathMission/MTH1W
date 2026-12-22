@@ -1,0 +1,13 @@
+\documentclass{mmebernatchez}
+\lecon{8.R}\titrelecon{Révision — Les données}\typedoc{Révision}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Données : 8, 12, 12, 15, 17, 18, 21, 24, 40.\par a) Calcule la moyenne, la médiane et le mode. b) Trouve l'étendue, les quartiles et l'EI. c) Trace le diagramme à moustaches. d) Quelle mesure de tendance centrale décrit le mieux ces données ?\rep{45pt}{a) moyenne $18{,}56$ ; médiane $17$ ; mode 12 \quad b) étendue 32 ; $Q_1=12$ ; $Q_3=22{,}5$ ; EI $=10{,}5$ \quad d) la médiane (40 est une valeur aberrante)}\par\smallskip\centerline{\begin{tikzpicture}[x=0.225cm]\draw[->] (4,0)--(45.2,0);\foreach \t in {4,8,...,44}{\draw (\t,0.1)--(\t,-0.1) node[below,font=\tiny]{\t};}\ifenseignant \draw[reponse,thick] (8,0.7)--(12,0.7);\draw[reponse,thick] (22.5,0.7)--(40,0.7);\draw[reponse,thick] (12,0.35) rectangle (22.5,1.05);\draw[reponse,thick] (17,0.35)--(17,1.05);\draw[reponse,thick] (8,0.5)--(8,0.9);\draw[reponse,thick] (40,0.5)--(40,0.9);\fi\end{tikzpicture}}\end{question}
+
+\begin{question}La moyenne de 6 nombres est 15. On ajoute un 7\textsuperscript{e} nombre et la moyenne devient 17. Quel est le 7\textsuperscript{e} nombre ?\rep{20pt}{$7(17)-6(15)=119-90=29$}\end{question}
+
+\begin{question}Associe chaque situation à une corrélation (positive, négative ou nulle) : a) l'âge d'un arbre et son diamètre ; b) la vitesse d'une voiture et le temps pour parcourir 100~km ; c) le mois de naissance et la taille.\rep{20pt}{a) positive \quad b) négative \quad c) nulle}\end{question}
+
+\begin{question}La droite la mieux ajustée qui relie le nombre d'heures travaillées $h$ et l'argent gagné $A$ est $A=15{,}5h+8$. a) Prédis le montant gagné pour 24~h. b) S'agit-il d'interpolation ou d'extrapolation si les données vont de 5 à 30~h ?\rep{25pt}{a) $15{,}5(24)+8=380$~\$ \quad b) interpolation}\end{question}
+
+\end{document}

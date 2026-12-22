@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{8.2}\titrelecon{Les mesures de dispersion et les diagrammes à moustaches}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Deux ensembles peuvent avoir la même moyenne mais être très différents : \{48, 50, 52\} et \{10, 50, 90\}. Les \textbf{mesures de dispersion} indiquent à quel point les données sont étalées.
+\begin{itemize}[itemsep=1pt]
+\item \textbf{Étendue :} valeur maximale $-$ valeur minimale.
+\item \textbf{Quartiles :} $Q_1$ est la médiane de la moitié inférieure des données ; $Q_2$ est la médiane ; $Q_3$ est la médiane de la moitié supérieure.
+\item \textbf{Écart interquartile} (EI) : $Q_3-Q_1$. Il donne l'étendue des 50~\% du milieu des données.
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[L'étendue et les quartiles]
+Données : 5, 7, 8, 10, 12, 13, 15, 18, 20, 22, 30. Trouve l'étendue, les quartiles et l'écart interquartile.
+\rep{40pt}{Étendue : $30-5=25$ \quad $Q_2=13$ \quad $Q_1=8$ (médiane de 5, 7, 8, 10, 12) \quad $Q_3=20$ (médiane de 15, 18, 20, 22, 30) \quad EI $=12$}
+\end{exemple}
+\begin{aretenir}[Le diagramme à moustaches]
+On trace une boîte de $Q_1$ à $Q_3$, une ligne dans la boîte à la médiane, puis des « moustaches » jusqu'au minimum et au maximum. Chaque partie contient environ 25~\% des données.
+\end{aretenir}
+\begin{exemple}[Tracer un diagramme à moustaches]
+Trace le diagramme à moustaches des données de l'exemple précédent.\par\smallskip\centerline{\begin{tikzpicture}[x=0.28125cm]\draw[->] (0,0)--(33.2,0);\foreach \t in {0,4,...,32}{\draw (\t,0.1)--(\t,-0.1) node[below,font=\tiny]{\t};}\ifenseignant \draw[reponse,thick] (5,0.7)--(8,0.7);\draw[reponse,thick] (20,0.7)--(30,0.7);\draw[reponse,thick] (8,0.35) rectangle (20,1.05);\draw[reponse,thick] (13,0.35)--(13,1.05);\draw[reponse,thick] (5,0.5)--(5,0.9);\draw[reponse,thick] (30,0.5)--(30,0.9);\fi\end{tikzpicture}}
+\end{exemple}
+\begin{exemple}[Comparer deux groupes]
+Voici les résultats de deux classes à un test.\par Classe A : 62, 70, 71, 75, 78, 80, 84, 88, 95 \quad Classe B : 55, 60, 68, 74, 79, 85, 90, 92, 98\par Compare les deux classes à l'aide des médianes et des écarts interquartiles.
+\rep{45pt}{A : $Q_1=70{,}5$, médiane $78$, $Q_3=86$, EI $=15{,}5$ \quad B : $Q_1=64$, médiane $79$, $Q_3=91$, EI $=27$\par Les médianes sont proches, mais les résultats de la classe B sont beaucoup plus dispersés.}
+\end{exemple}
+\end{document}

@@ -1,0 +1,14 @@
+\documentclass{mmebernatchez}
+\lecon{8.3}\titrelecon{Les diagrammes de dispersion}\typedoc{Devoir}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+\begin{question}Décris la corrélation entre les variables. a) le nombre d'heures de télévision par semaine et les résultats scolaires \quad b) la température extérieure et les ventes de crème glacée \quad c) la couleur des yeux et la taille\rep{25pt}{a) probablement négative \quad b) positive \quad c) nulle}\end{question}
+
+\begin{question}Le tableau donne la température extérieure et la consommation de chauffage d'une maison (kWh par jour).\par\smallskip\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|c|c|c|c|c|c|c|c|}\hline\rowcolor{papier}Température ($^\circ$C) & -5 & 0 & 5 & 10 & 15 & 20 & 25\\\hline kWh & 42 & 38 & 33 & 27 & 24 & 18 & 14\\\hline\end{tabular}\end{center}
+a) Trace le diagramme de dispersion et la droite la mieux ajustée. b) Décris la corrélation. c) Trouve l'équation de la droite. d) Prédis la consommation à $-10\,^\circ$C.
+\grillegraphe{scale only axis,width=6cm,height=4.5cm,xmin=-15,xmax=30,ymin=0,ymax=50,xtick distance=5,ytick distance=10,ticklabel style={font=\tiny}}{\addplot[only marks,mark=*,reponse] coordinates {(-5,42) (0,38) (5,33) (10,27) (15,24) (20,18) (25,14)};\addplot[reponse,line width=1.1pt,domain=-15:30]{-0.94*x+38};}
+\rep{30pt}{b) négative forte \quad c) environ $y=-0{,}94x+38$ \quad d) $y\approx-0{,}94(-10)+38\approx47$ kWh (extrapolation)}\end{question}
+
+\begin{question}Une étude montre une forte corrélation positive entre les ventes de crème glacée et le nombre de coups de soleil. Est-ce que la crème glacée cause les coups de soleil ? Explique.\rep{30pt}{Non. Une troisième variable, la chaleur (l'ensoleillement), fait augmenter les deux. Corrélation n'est pas causalité.}\end{question}
+
+\end{document}
