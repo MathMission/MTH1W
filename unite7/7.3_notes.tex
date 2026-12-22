@@ -1,0 +1,30 @@
+\documentclass{mmebernatchez}
+\lecon{7.3}\titrelecon{Les figures composées}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}[Formules d'aire et de périmètre]
+\begin{center}\renewcommand{\arraystretch}{1.35}\begin{tabular}{|l|l|l|}\hline\rowcolor{papier}Figure & Aire & Périmètre\\\hline
+Rectangle & $A=Lw$ & $P=2L+2w$\\\hline Triangle & $A=\frac{bh}2$ & somme des côtés\\\hline Parallélogramme & $A=bh$ & somme des côtés\\\hline
+Trapèze & $A=\frac{(B+b)h}2$ & somme des côtés\\\hline Cercle & $A=\pi r^2$ & $C=2\pi r=\pi d$\\\hline\end{tabular}\end{center}
+Une \textbf{figure composée} est formée de plusieurs figures simples. On calcule son aire en \textbf{additionnant} (ou en \textbf{soustrayant}) les aires des parties. Son périmètre est la longueur de la \textbf{frontière extérieure} seulement.
+\end{aretenir}
+\begin{exemple}[Une maison]
+\par\medskip\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[scale=0.42]\draw[thick] (0,0) rectangle (8,5);\draw[thick] (0,5)--(4,8)--(8,5);\draw[dashed] (4,5)--(4,8);
+\node[below] at (4,0){8 m};\node[left] at (0,2.5){5 m};\node[right,font=\small] at (4,6.5){3 m};\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}Trouve l'aire de la figure.\rep{60pt}{Rectangle : $8\times5=40$ m$^2$\par Triangle : $\frac{8\times3}2=12$ m$^2$\par Aire totale : $52$ m$^2$}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Un rectangle et un demi-cercle]
+\par\medskip\noindent\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[scale=0.4]\draw[thick] (3,6)--(0,6)--(0,0)--(10,0)--(10,6)--(7,6);\draw[thick] (3,6)--(7,6) node[midway,above]{};\draw[thick] (7,6) arc (0:180:2);\draw[dashed] (3,6)--(7,6);
+\node[below] at (5,0){10 cm};\node[left] at (0,3){6 cm};\node[font=\scriptsize] at (5,6.5){6 cm};\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.55\linewidth}\vspace{0pt}Une fenêtre est formée d'un rectangle de 10~cm sur 6~cm surmonté d'un demi-cercle de 6~cm de diamètre centré sur le côté supérieur. Trouve son aire.\rep{55pt}{Rectangle : $60$ cm$^2$ \quad Demi-cercle : $\frac12\pi(3)^2\approx14{,}14$ cm$^2$\par Aire $\approx74{,}14$ cm$^2$}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Soustraire une aire]
+Un carré de 12~cm de côté est percé d'un trou circulaire de 4~cm de rayon. Trouve l'aire de la région qui reste.
+\rep{25pt}{$144-\pi(4)^2\approx144-50{,}27=93{,}73$ cm$^2$}
+\end{exemple}
+\begin{exemple}[Le périmètre]
+Trouve le périmètre d'une piste formée d'un rectangle de 80~m sur 50~m dont les deux petits côtés sont remplacés par des demi-cercles de 50~m de diamètre.
+\rep{30pt}{Deux côtés droits : $2(80)=160$ m ; deux demi-cercles = un cercle : $\pi(50)\approx157{,}08$ m ; $P\approx317{,}08$ m}
+\end{exemple}
+\end{document}

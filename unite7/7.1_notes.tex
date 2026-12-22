@@ -1,0 +1,43 @@
+\documentclass{mmebernatchez}
+\lecon{7.1}\titrelecon{Les relations entre les angles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Les propriétés des angles à connaître}
+\begin{aretenir}
+\begin{itemize}[itemsep=1pt]
+\item Angles \textbf{complémentaires} : leur somme est $90^\circ$. \quad Angles \textbf{supplémentaires} : leur somme est $180^\circ$.
+\item Angles \textbf{opposés par le sommet} : ils sont égaux.
+\item Autour d'un point, la somme des angles est $360^\circ$.
+\end{itemize}
+Quand deux droites \textbf{parallèles} sont coupées par une \textbf{sécante} :
+\end{aretenir}
+\par\medskip\noindent\begin{minipage}[t]{0.40\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[scale=0.85,every node/.style={font=\small}]
+\draw[thick,->] (-0.5,2)--(6.5,2);\draw[thick,->] (-0.5,0)--(6.5,0);\draw[thick] (1,-1.2)--(5,3.2);
+\node at (3.6,2.35){1};\node at (2.85,2.35){2};\node at (2.8,1.65){3};\node at (3.6,1.65){4};
+\node at (1.8,0.35){5};\node at (1.05,0.35){6};\node at (1.0,-0.35){7};\node at (1.8,-0.35){8};\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.57\linewidth}\vspace{0pt}\begin{itemize}[itemsep=1pt]
+\item Angles \textbf{correspondants} (forme de F) : égaux. Ex. : $\angle1=\angle5$.
+\item Angles \textbf{alternes-internes} (forme de Z) : égaux. Ex. : $\angle3=\angle5$.
+\item Angles \textbf{internes du même côté} (forme de C) : supplémentaires. Ex. : $\angle4+\angle5=180^\circ$.
+\end{itemize}\end{minipage}\par\medskip
+
+\partie{B}{Appliquer les propriétés}
+\begin{exemple}[Trouver les angles]
+Dans la figure ci-dessus, $\angle1=65^\circ$. Trouve la mesure de tous les autres angles et justifie.
+\rep{45pt}{$\angle3=65^\circ$ (opposés par le sommet) ; $\angle2=\angle4=115^\circ$ (supplémentaires) ; $\angle5=65^\circ$ (correspondants à $\angle1$) ; $\angle7=65^\circ$ ; $\angle6=\angle8=115^\circ$.}
+\end{exemple}
+\begin{exemple}[Résoudre pour $x$]
+a) Deux angles supplémentaires mesurent $(3x+20)^\circ$ et $(2x-15)^\circ$. \quad b) Deux angles alternes-internes mesurent $(5x-12)^\circ$ et $(3x+18)^\circ$.
+\rep{35pt}{a) $5x+5=180$ ; $x=35$ : $125^\circ$ et $55^\circ$ \quad b) $5x-12=3x+18$ ; $x=15$ : $63^\circ$}
+\end{exemple}
+
+\partie{C}{La somme des angles d'un polygone}
+\begin{aretenir}
+La somme des angles intérieurs d'un polygone à $n$ côtés est $S=180^\circ(n-2)$.\par
+Dans un polygone \textbf{régulier}, chaque angle intérieur mesure $\dfrac{180^\circ(n-2)}{n}$. La somme des angles extérieurs de tout polygone convexe est $360^\circ$.
+\end{aretenir}
+\begin{exemple}[Les polygones]
+a) Quelle est la somme des angles intérieurs d'un octogone ? \quad b) Combien de côtés a un polygone régulier dont chaque angle intérieur mesure $140^\circ$ ? \quad c) Un pentagone a des angles de $100^\circ$, $120^\circ$, $95^\circ$, $110^\circ$ et $x$. Trouve $x$.
+\rep{50pt}{a) $180(6)=1080^\circ$ \quad b) $\frac{180(n-2)}n=140$ ; $180n-360=140n$ ; $n=9$ côtés \quad c) $540-(100+120+95+110)=115^\circ$}
+\end{exemple}
+\end{document}

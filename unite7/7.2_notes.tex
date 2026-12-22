@@ -1,0 +1,30 @@
+\documentclass{mmebernatchez}
+\lecon{7.2}\titrelecon{Les angles dans les triangles et les cercles}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Les propriétés des triangles}
+\begin{aretenir}
+\begin{itemize}[itemsep=1pt]
+\item La somme des angles intérieurs d'un triangle est $180^\circ$.
+\item \textbf{Théorème de l'angle extérieur :} un angle extérieur est égal à la somme des deux angles intérieurs non adjacents.
+\item Dans un triangle \textbf{isocèle}, les angles opposés aux côtés égaux sont égaux.
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Résoudre pour $x$]
+a) Un triangle isocèle a un angle au sommet de $40^\circ$. Trouve les deux autres angles.\par b) Un triangle a des angles intérieurs de $52^\circ$ et $71^\circ$. Trouve l'angle extérieur adjacent au troisième angle.\par c) Les angles d'un triangle mesurent $x$, $(2x+15)^\circ$ et $(x+25)^\circ$.
+\rep{45pt}{a) $\frac{180-40}2=70^\circ$ chacun \quad b) $52+71=123^\circ$ (théorème de l'angle extérieur) \quad c) $4x+40=180$ ; $x=35$ : $35^\circ$, $85^\circ$, $60^\circ$}
+\end{exemple}
+
+\partie{B}{Les propriétés des angles dans un cercle}
+\begin{aretenir}
+\noindent\begin{minipage}[t]{0.32\linewidth}\centering\begin{tikzpicture}[scale=0.8]\draw (0,0) circle (1);\coordinate (A) at (-0.7,-0.71);\coordinate (B) at (0.7,-0.71);\coordinate (P) at (-0.5,0.87);\coordinate (Q) at (0.6,0.8);
+\draw (A)--(P)--(B);\draw (A)--(Q)--(B);\end{tikzpicture}\par\small Les angles inscrits qui interceptent le même arc sont \textbf{égaux}.\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\centering\begin{tikzpicture}[scale=0.8]\draw (0,0) circle (1);\draw (-1,0)--(1,0);\draw (-1,0)--(0.4,0.92)--(1,0);\fill (0,0) circle (1pt);\draw (0.4,0.92) ++(-123:0.18) -- ++(-33:0.18) -- ++(57:0.18);\end{tikzpicture}\par\small Un angle inscrit dans un \textbf{demi-cercle} mesure $90^\circ$.\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}\centering\begin{tikzpicture}[scale=0.8]\draw (0,0) circle (1);\coordinate (A) at (-0.8,-0.6);\coordinate (B) at (0.8,-0.6);\coordinate (P) at (0,1);\draw (A)--(P)--(B);\draw (A)--(0,0)--(B);\fill (0,0) circle (1pt);\end{tikzpicture}\par\small L'angle au \textbf{centre} est le \textbf{double} de l'angle inscrit qui intercepte le même arc.\end{minipage}
+\end{aretenir}
+\begin{exemple}[Les angles dans un cercle]
+a) Un angle inscrit intercepte le même arc qu'un angle au centre de $110^\circ$. Combien mesure l'angle inscrit ?\par b) Le triangle $ABC$ est inscrit dans un cercle et $AB$ est un diamètre. Si $\angle A=34^\circ$, trouve $\angle B$.\par c) Deux angles inscrits interceptent le même arc. L'un mesure $(3x+5)^\circ$ et l'autre $47^\circ$. Trouve $x$.
+\rep{45pt}{a) $55^\circ$ \quad b) $\angle C=90^\circ$ (demi-cercle) ; $\angle B=56^\circ$ \quad c) $3x+5=47$ ; $x=14$}
+\end{exemple}
+\end{document}

@@ -1,0 +1,46 @@
+\documentclass{mmebernatchez}
+\lecon{7.4}\titrelecon{Le théorème de Pythagore}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\partie{A}{Le théorème}
+\begin{aretenir}
+\par\medskip\noindent\begin{minipage}[t]{0.35\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[font=\small]
+\draw[thick] (0,0)--(3,0)--(3,2.25)--cycle;
+\node at (-0.3,-0.11) {$A$};
+\node[font=\scriptsize] at (3.28,1.23) {$a$};
+\node at (3.26,-0.19) {$C$};
+\node[font=\scriptsize] at (1.26,1.31) {$c$};
+\node at (3.18,2.52) {$B$};
+\node[font=\scriptsize] at (1.33,-0.25) {$b$};
+\draw (3,0.2)--(2.8,0.2)--(2.8,0);
+\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.62\linewidth}\vspace{0pt}Dans un triangle rectangle, le carré de l'\textbf{hypoténuse} (le côté opposé à l'angle droit, le plus long) est égal à la somme des carrés des deux autres côtés :
+\[a^2+b^2=c^2\]
+Le théorème permet de trouver un côté quand on connaît les deux autres.\end{minipage}\par\medskip
+
+\end{aretenir}
+\begin{exemple}[Une preuve visuelle]
+Un triangle de côtés 3, 4 et 5 est rectangle. On construit un carré sur chaque côté. Compare les aires.
+\rep{20pt}{$3^2+4^2=9+16=25=5^2$ : l'aire du grand carré est la somme des aires des deux petits.}
+\end{exemple}
+
+\partie{B}{Trouver un côté}
+\begin{exemple}[Trouver l'hypoténuse ou un côté de l'angle droit]
+Trouve la longueur inconnue, au dixième près. \quad a) cathètes 7~cm et 10~cm \quad b) hypoténuse 15~m et un côté de 9~m \quad c) hypoténuse 20~cm et un côté de 13~cm
+\rep{45pt}{a) $c^2=49+100=149$ ; $c\approx12{,}2$ cm \quad b) $b^2=225-81=144$ ; $b=12$ m \quad c) $b^2=400-169=231$ ; $b\approx15{,}2$ cm}
+\end{exemple}
+
+\partie{C}{Appliquer le théorème}
+\begin{exemple}[Un écran]
+La taille annoncée d'un écran est la longueur de sa diagonale. Un écran de 55~po a une largeur de 48~po. Quelle est sa hauteur ?
+\rep{25pt}{$h^2=55^2-48^2=3025-2304=721$ ; $h\approx26{,}9$ po}
+\end{exemple}
+\begin{exemple}[Un trajet]
+Zeke roule 64~km vers le nord, puis 48~km vers l'est. À quelle distance en ligne droite est-il de son point de départ ?
+\rep{25pt}{$d^2=64^2+48^2=6400$ ; $d=80$ km}
+\end{exemple}
+\begin{exemple}[L'aire d'un triangle isocèle]
+Un triangle isocèle a deux côtés de 13~cm et une base de 10~cm. Trouve sa hauteur, puis son aire.
+\rep{30pt}{La hauteur coupe la base en deux : $h^2=13^2-5^2=144$ ; $h=12$ cm ; $A=\frac{10(12)}2=60$ cm$^2$}
+\end{exemple}
+\end{document}
