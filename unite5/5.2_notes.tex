@@ -1,0 +1,27 @@
+\documentclass{mmebernatchez}
+\lecon{5.2}\titrelecon{Les relations linéaires et non linéaires}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Une \textbf{relation} décrit le lien entre deux variables. La variable \textbf{indépendante} ($x$) est celle qu'on choisit ; la variable \textbf{dépendante} ($y$) dépend de $x$.\par
+Une relation est \textbf{linéaire} si son graphique est une droite. Dans une table de valeurs où $x$ augmente d'un pas constant, une relation est linéaire si ses \textbf{premières différences} (les variations de $y$) sont \textbf{constantes}.
+\end{aretenir}
+\begin{exemple}[Les premières différences]
+Calcule les premières différences ($\Delta y$) et détermine si chaque relation est linéaire.\par\medskip
+\noindent\begin{minipage}[t]{0.32\linewidth}a)\ \begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$&$y$&$\Delta y$\\\hline 0&3&\\\hline 1&5&2\\\hline 2&7&2\\\hline 3&9&2\\\hline 4&11&2\\\hline \end{tabular}\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}b)\ \begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$&$y$&$\Delta y$\\\hline 0&0&\\\hline 1&1&1\\\hline 2&4&3\\\hline 3&9&5\\\hline 4&16&7\\\hline \end{tabular}\end{minipage}\hfill
+\begin{minipage}[t]{0.32\linewidth}c)\ \begin{tabular}{|c|c|c|}\hline\rowcolor{papier}$x$&$y$&$\Delta y$\\\hline -2&10&\\\hline 0&7&$-3$\\\hline 2&4&$-3$\\\hline 4&1&$-3$\\\hline 6&-2&$-3$\\\hline \end{tabular}\end{minipage}
+\rep{30pt}{a) Linéaire (premières différences constantes : 2). \quad b) Non linéaire (différences 1, 3, 5, 7). \quad c) Linéaire (différences constantes : $-3$).}
+\end{exemple}
+\begin{exemple}[Tracer une relation]
+Un abonnement de vélo-partage coûte 5~\$ plus 2~\$ par heure. a) Fais une table de valeurs pour 0 à 4 heures. b) Trace le graphique (heures en abscisse, coût en ordonnée). c) La relation est-elle linéaire ?\par\medskip
+\noindent\begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\begin{tabular}{|c|c|}\hline\rowcolor{papier}$h$&$C$\\\hline 0&\rouge{5}\\\hline 1&\rouge{7}\\\hline 2&\rouge{9}\\\hline 3&\rouge{11}\\\hline 4&\rouge{13}\\\hline \end{tabular}\end{minipage}\hfill\begin{minipage}[t]{0.67\linewidth}\vspace{0pt}\grillegraphe{scale only axis,width=5cm,height=4.2cm,xmin=0,xmax=5,ymin=0,ymax=15,xtick distance=1,ytick distance=2,ticklabel style={font=\tiny}}{\addplot[reponse,line width=1.2pt,mark=*,domain=0:4,samples=5]{5+2*x};}\end{minipage}\par\medskip
+
+\rep{25pt}{c) Oui : le coût augmente de 2~\$ chaque heure ; les points sont alignés. Équation : $C=2h+5$.}
+\end{exemple}
+\begin{exemple}[Continue ou discrète ?]
+Une relation est \textbf{continue} si toutes les valeurs entre les points ont un sens (on relie les points) ; elle est \textbf{discrète} si seules certaines valeurs ont un sens (on ne relie pas les points). Classe : a) la hauteur d'une bougie selon le temps ; b) le coût selon le nombre de billets achetés.
+\rep{25pt}{a) continue \quad b) discrète (on ne peut pas acheter 2,5 billets)}
+\end{exemple}
+\end{document}

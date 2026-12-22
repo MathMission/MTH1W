@@ -1,0 +1,30 @@
+\documentclass{mmebernatchez}
+\lecon{5.4}\titrelecon{La forme pente-ordonnée à l'origine}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+L'équation d'une droite sous la \textbf{forme pente-ordonnée à l'origine} est
+\[y=mx+b\]
+où $m$ est la \textbf{pente} et $b$ est l'\textbf{ordonnée à l'origine} (la valeur de $y$ où la droite coupe l'axe des $y$, au point $(0,b)$).\par
+\textbf{Pour tracer :} on place l'ordonnée à l'origine $(0,b)$, puis on utilise la pente (déplacement vertical sur déplacement horizontal) pour trouver d'autres points.\par
+Cas particuliers : $y=b$ est une droite \textbf{horizontale} ; $x=a$ est une droite \textbf{verticale}.
+\end{aretenir}
+\begin{exemple}[Lire la pente et l'ordonnée à l'origine]
+a) $y=4x-7$ \quad b) $y=-\frac23x+5$ \quad c) $y=x$ \quad d) $y=-6$
+\rep{25pt}{a) $m=4$, $b=-7$ \quad b) $m=-\frac23$, $b=5$ \quad c) $m=1$, $b=0$ \quad d) $m=0$, $b=-6$}
+\end{exemple}
+\begin{exemple}[Tracer]
+Trace : a) $y=2x-3$ \qquad b) $y=-\frac12x+4$ \qquad c) $x=-5$
+\grilledix[]{\droite{2*x-3}\pt{0,-3}\pt{1,-1}\droite[reponse!60!black]{-0.5*x+4}\pt{0,4}\pt{2,3}\addplot[reponse!40!black,line width=1.2pt] coordinates {(-5,-10) (-5,10)};}
+\end{exemple}
+\begin{exemple}[Écrire l'équation]
+a) Écris l'équation de la droite de pente $-3$ et d'ordonnée à l'origine 8.\par b) Écris l'équation d'une droite à partir de son graphique.
+\noindent\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=4.3cm,height=4.3cm,xmin=-6,xmax=6,ymin=-6,ymax=6,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}]\addplot[black,line width=1.2pt,domain=-6:6]{0.75*x-2};\end{axis}\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.52\linewidth}\vspace{0pt}\rep{60pt}{a) $y=-3x+8$\par b) Ordonnée à l'origine $-2$ ; points $(0,-2)$ et $(4,1)$ : $m=\frac34$.\par $y=\frac34x-2$}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Une situation]
+Une plombière demande 80~\$ pour le déplacement plus 65~\$ l'heure. a) Écris l'équation du coût $C$ pour $h$ heures. b) Que représentent la pente et l'ordonnée à l'origine ? c) Combien coûte une réparation de 3,5~h ?
+\rep{40pt}{a) $C=65h+80$ \quad b) pente : le taux horaire (65~\$/h) ; ordonnée à l'origine : les frais fixes (80~\$) \quad c) $65(3{,}5)+80=307{,}50$~\$}
+\end{exemple}
+\end{document}

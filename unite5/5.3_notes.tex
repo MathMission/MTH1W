@@ -1,0 +1,29 @@
+\documentclass{mmebernatchez}
+\lecon{5.3}\titrelecon{La pente}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+La \textbf{pente} ($m$) mesure l'inclinaison d'une droite : c'est le rapport de la \textbf{variation verticale} (déplacement vertical) sur la \textbf{variation horizontale} (déplacement horizontal).
+\[m=\frac{\text{déplacement vertical}}{\text{déplacement horizontal}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}\]
+\begin{center}\begin{tikzpicture}[scale=0.5,every node/.style={font=\small}]\draw[thick] (0,0)--(3,2);\node at (1.5,-0.6){positive};
+\draw[thick] (6,2)--(9,0);\node at (7.5,-0.6){négative};\draw[thick] (12,1)--(15,1);\node at (13.5,-0.6){nulle};\draw[thick] (18.5,0)--(18.5,2);\node at (18.5,-0.6){non définie};\end{tikzpicture}\end{center}
+Dans une situation, la pente est un \textbf{taux de variation} (par exemple, des km/h ou des \$/h).
+\end{aretenir}
+\begin{exemple}[La pente à partir de deux points]
+Trouve la pente de la droite qui passe par chaque paire de points. \par a) $(1,2)$ et $(4,8)$ \quad b) $(-3,5)$ et $(3,-1)$ \quad c) $(2,-4)$ et $(7,-4)$ \quad d) $(-1,3)$ et $(-1,7)$
+\rep{40pt}{a) $\frac{8-2}{4-1}=2$ \quad b) $\frac{-1-5}{3-(-3)}=-1$ \quad c) $\frac0{5}=0$ (droite horizontale) \quad d) $\frac4{0}$ : non définie (droite verticale)}
+\end{exemple}
+\begin{exemple}[La pente à partir d'un graphique]
+\noindent\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,scale only axis,width=4.5cm,height=4.5cm,xmin=-6,xmax=6,ymin=-6,ymax=6,xtick distance=2,ytick distance=2,minor x tick num=1,minor y tick num=1,ticklabel style={font=\tiny}]\addplot[black,line width=1.2pt,domain=-6:6]{-2/3*x+1};\fill (axis cs:-3,3) circle (2pt);\fill (axis cs:3,-1) circle (2pt);\end{axis}\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.52\linewidth}\vspace{0pt}Trouve la pente de la droite.\rep{50pt}{Points $(-3,3)$ et $(3,-1)$ : \ $m=\frac{-4}{6}=-\frac23$\par (on descend de 2 quand on avance de 3)}\end{minipage}\par\medskip
+
+\end{exemple}
+\begin{exemple}[Tracer une droite à partir d'un point et de la pente]
+Trace la droite qui passe par $(-2,-3)$ et dont la pente est $\frac34$.
+\grilledix[]{\droite{0.75*x-1.5}\pt{-2,-3}\pt{2,0}\pt{6,3}}\rep{15pt}{À partir de $(-2,-3)$ : on monte de 3 et on avance de 4 : $(2,0)$, puis $(6,3)$.}
+\end{exemple}
+\begin{exemple}[Un taux de variation]
+Une voiture a parcouru 150~km après 2~h et 375~km après 5~h. Quelle est la pente du graphique distance-temps ? Que représente-t-elle ?
+\rep{25pt}{$m=\frac{375-150}{5-2}=75$ : la vitesse est de 75 km/h.}
+\end{exemple}
+\end{document}

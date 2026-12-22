@@ -1,0 +1,24 @@
+\documentclass{mmebernatchez}
+\lecon{5.1}\titrelecon{Le plan cartésien}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Le \textbf{plan cartésien} est formé de deux droites numériques perpendiculaires : l'\textbf{axe des $x$} (horizontal) et l'\textbf{axe des $y$} (vertical). Elles se croisent à l'\textbf{origine} $(0,0)$ et divisent le plan en quatre \textbf{quadrants}.\par
+Un point est repéré par un \textbf{couple} $(x,y)$ : on se déplace d'abord horizontalement de $x$, puis verticalement de $y$.
+\end{aretenir}
+\noindent\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}\begin{center}\begin{tikzpicture}[scale=0.38]\draw[help lines,gray!30] (-5,-5) grid (5,5);\draw[->,thick] (-5.4,0)--(5.4,0) node[right]{$x$};\draw[->,thick] (0,-5.4)--(0,5.4) node[above]{$y$};
+\node at (2.6,2.6){I};\node at (-2.6,2.6){II};\node at (-2.6,-2.6){III};\node at (2.6,-2.6){IV};\node[below left,font=\scriptsize] at (0,0){$O$};\end{tikzpicture}\end{center}\end{minipage}\hfill\begin{minipage}[t]{0.52\linewidth}\vspace{0pt}\begin{exemple}[Les quadrants]
+Dans quel quadrant ou sur quel axe se trouve chaque point ?\par $A(3,-4)$ ; $B(-2,5)$ ; $C(-1,-6)$ ; $D(0,3)$ ; $E(4,1)$
+\rep{40pt}{$A$ : IV ; $B$ : II ; $C$ : III ; $D$ : sur l'axe des $y$ ; $E$ : I}
+\end{exemple}\end{minipage}\par\medskip
+
+\begin{exemple}[Placer des points]
+Place les points $A(4,2)$, $B(-3,5)$, $C(-6,-2)$, $D(0,-4)$ et $E(5,-7)$.
+\grilledix[]{\pt{4,2}\pt{-3,5}\pt{-6,-2}\pt{0,-4}\pt{5,-7}\node[reponse,above right,font=\tiny] at (axis cs:4,2){A};\node[reponse,above right,font=\tiny] at (axis cs:-3,5){B};\node[reponse,above right,font=\tiny] at (axis cs:-6,-2){C};\node[reponse,above right,font=\tiny] at (axis cs:0,-4){D};\node[reponse,above right,font=\tiny] at (axis cs:5,-7){E};}
+\end{exemple}
+\begin{exemple}[Une figure]
+Les points $A(-4,1)$, $B(2,1)$ et $C(2,-3)$ sont trois sommets d'un rectangle. Trouve le quatrième sommet $D$, puis calcule le périmètre et l'aire du rectangle.
+\rep{35pt}{$D(-4,-3)$ ; longueur $6$, largeur $4$ ; $P=20$ unités ; $A=24$ unités carrées}
+\end{exemple}
+\end{document}
