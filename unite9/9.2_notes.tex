@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{9.2}\titrelecon{L'intérêt composé}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Avec l'\textbf{intérêt composé}, l'intérêt gagné est ajouté au capital à la fin de chaque période ; on gagne ensuite de l'intérêt sur l'intérêt.
+\[A=P(1+i)^n \qquad i=\frac{\text{taux annuel}}{\text{nombre de périodes par année}} \qquad n=\text{nombre de périodes}\]
+\begin{center}\renewcommand{\arraystretch}{1.2}\begin{tabular}{|l|c|c|c|c|c|}\hline\rowcolor{papier}Fréquence & annuelle & semestrielle & trimestrielle & mensuelle & quotidienne\\\hline Périodes par année & 1 & 2 & 4 & 12 & 365\\\hline\end{tabular}\end{center}
+\end{aretenir}
+\begin{exemple}[Comparer l'intérêt simple et l'intérêt composé]
+On place 1000~\$ à 10~\% par année pendant 3 ans. Complète le tableau.\par\smallskip
+\begin{center}\renewcommand{\arraystretch}{1.25}\begin{tabular}{|c|c|c|}\hline\rowcolor{papier}Année & Intérêt simple & Intérêt composé annuellement\\\hline 1 & \rouge{1100,00 \$} & \rouge{1100,00 \$}\\\hline 2 & \rouge{1200,00 \$} & \rouge{1210,00 \$}\\\hline 3 & \rouge{1300,00 \$} & \rouge{1331,00 \$}\\\hline\end{tabular}\end{center}
+\rep{15pt}{L'intérêt composé croît plus vite : relation exponentielle plutôt que linéaire.}
+\end{exemple}
+\begin{exemple}[Différentes fréquences]
+Compare la valeur de 1000~\$ placés à 6~\% par année pendant 1 an, composé : a) annuellement ; b) mensuellement ; c) quotidiennement.
+\rep{35pt}{a) $1000(1{,}06)^1=1060{,}00$~\$ \quad b) $1000\left(1+\frac{0{,}06}{12}\right)^{12}\approx1061{,}68$~\$ \quad c) $1000\left(1+\frac{0{,}06}{365}\right)^{365}\approx1061{,}83$~\$}
+\end{exemple}
+\begin{exemple}[Choisir la meilleure banque]
+La banque A offre 4,8~\% composé annuellement ; la banque B offre 4,7~\% composé mensuellement. Laquelle est meilleure pour 5000~\$ pendant 5 ans ?
+\rep{30pt}{A : $5000(1{,}048)^5\approx6\,320{,}86$~\$ \quad B : $5000\left(1+\frac{0{,}047}{12}\right)^{60}\approx6\,321{,}64$~\$ : la banque B.}
+\end{exemple}
+\begin{exemple}[Trouver le capital]
+Combien faut-il placer aujourd'hui à 5~\% composé trimestriellement pour avoir 10\,000~\$ dans 8 ans ?
+\rep{25pt}{$10\,000=P(1{,}0125)^{32}$ ; $P=\frac{10\,000}{1{,}0125^{32}}\approx6\,719{,}84$~\$}
+\end{exemple}
+\end{document}
