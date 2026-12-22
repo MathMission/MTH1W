@@ -1,0 +1,28 @@
+\documentclass{mmebernatchez}
+\lecon{4.5}\titrelecon{Résoudre des inéquations du premier degré}\typedoc{Notes de cours}\credit{Kyle Jensen (jensenmath.ca)}
+\begin{document}
+
+
+\begin{aretenir}
+Une \textbf{inéquation} compare deux expressions avec $<$, $>$, $\le$ ou $\ge$. Sa solution est un \textbf{ensemble} de valeurs, qu'on représente sur une droite numérique :
+\begin{itemize}[itemsep=0pt]
+\item cercle \textbf{vide} ($\circ$) pour $<$ ou $>$ : la valeur n'est pas incluse ;
+\item cercle \textbf{plein} ($\bullet$) pour $\le$ ou $\ge$ : la valeur est incluse.
+\end{itemize}
+On résout une inéquation comme une équation, \textbf{sauf} : quand on multiplie ou divise les deux côtés par un \textbf{nombre négatif}, on doit \textbf{inverser le sens} du symbole d'inégalité.\par
+Exemple : $-2x<6$ \ $\to$ \ $x>-3$ \quad (car $-2(-4)=8$ n'est pas $<6$, mais $-2(0)=0<6$).
+\end{aretenir}
+\begin{exemple}[Représenter des inéquations]
+Représente sur une droite numérique. \quad a) $x>2$ \qquad b) $x\le-1$\par\smallskip
+a) \ifenseignant\begin{tikzpicture}[scale=0.42]\draw[<->] (-6.6,0)--(6.6,0);\foreach \x in {-6,...,6}{\draw (\x,0.12)--(\x,-0.12) node[below,font=\tiny]{$\x$};}\draw[reponse,line width=2pt,->] (2,0.35)--(6.6,0.35);\draw[reponse,thick,fill=white] (2,0.35) circle (0.16);\end{tikzpicture}\else\begin{tikzpicture}[scale=0.42]\draw[<->] (-6.6,0)--(6.6,0);\foreach \x in {-6,...,6}{\draw (\x,0.12)--(\x,-0.12) node[below,font=\tiny]{$\x$};}\end{tikzpicture}\fi\qquad
+b) \ifenseignant\begin{tikzpicture}[scale=0.42]\draw[<->] (-6.6,0)--(6.6,0);\foreach \x in {-6,...,6}{\draw (\x,0.12)--(\x,-0.12) node[below,font=\tiny]{$\x$};}\draw[reponse,line width=2pt,->] (-1,0.35)--(-6.6,0.35);\draw[reponse,thick,fill=black] (-1,0.35) circle (0.16);\end{tikzpicture}\else\begin{tikzpicture}[scale=0.42]\draw[<->] (-6.6,0)--(6.6,0);\foreach \x in {-6,...,6}{\draw (\x,0.12)--(\x,-0.12) node[below,font=\tiny]{$\x$};}\end{tikzpicture}\fi
+\end{exemple}
+\begin{exemple}[Résoudre]
+Résous et représente la solution. \par a) $3x-4\ge11$ \qquad b) $5-2x>13$ \qquad c) $4(x+1)<2x-6$ \qquad d) $\frac{x}{-3}+2\le4$
+\rep{60pt}{a) $3x\ge15$ ; $x\ge5$ \quad b) $-2x>8$ ; $x<-4$ (on inverse le sens) \quad c) $4x+4<2x-6$ ; $2x<-10$ ; $x<-5$\par d) $\frac x{-3}\le2$ ; $x\ge-6$ (on multiplie par $-3$ : on inverse le sens)}
+\end{exemple}
+\begin{exemple}[Une situation]
+Kim a 120~\$. Elle veut acheter un jeu de 45~\$ et des cartes à 7,50~\$ chacune. Combien de cartes peut-elle acheter au maximum ?
+\rep{30pt}{$45+7{,}5c\le120$ ; $7{,}5c\le75$ ; $c\le10$ : au maximum 10 cartes.}
+\end{exemple}
+\end{document}
